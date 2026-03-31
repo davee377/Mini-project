@@ -1,0 +1,7 @@
+{
+  "name": "Club Connect",
+  "description": "A centralized university platform for managing clubs, events, participation, and certificates.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
